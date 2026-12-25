@@ -1,0 +1,20 @@
+{
+  "name": "langchain_ibm",
+  "package": "langchain-ibm",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_ibm للغة APL",
+  "description": "مكتبة langchain_ibm للغة APL. كلمات عربية للغة APL تلف حزمة langchain_ibm.",
+  "entry": "langchain_ibm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-ibm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_ibm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_ibm"
+}
